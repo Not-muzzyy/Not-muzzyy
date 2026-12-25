@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="1200" height="46" role="img" aria-label="Status Ticker">
+  <defs>
+    <clipPath id="tickClip">
+      <rect x="16" y="0" width="1168" height="46"/>
+    </clipPath>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+      @keyframes scroll {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-2400px); }
+      }
+      .track { animation: scroll 28s linear infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1200" height="46" fill="#f2f2f2"/>
+  <rect x="16" y="4" width="1168" height="38" fill="none" stroke="#080808" stroke-width="1.6"/>
+  <g clip-path="url(#tickClip)">
+    <g class="track">
+      <text x="20" y="28" textLength="2380" lengthAdjust="spacing" class="mono" font-size="13" font-weight="800" letter-spacing="1.4" fill="#080808">/// WARNING: SUBJECT SHIPS TO PROD AT 03:00 IST   /// PHISHING DETECTED IN ENGLISH, HINDI &amp; HINGLISH   /// 0 KNOWN BUGS (UNVERIFIED)   /// 'TEMPORARY FIX' AGE: 14 MONTHS   /// CLEARANCE: LEVEL-5   /// PRESS F12 TO FEEL LIKE A HACKER   /// THREAT LEVEL: MILDLY CAFFEINATED   </text>
+      <text x="2420" y="28" textLength="2380" lengthAdjust="spacing" class="mono" font-size="13" font-weight="800" letter-spacing="1.4" fill="#080808">/// WARNING: SUBJECT SHIPS TO PROD AT 03:00 IST   /// PHISHING DETECTED IN ENGLISH, HINDI &amp; HINGLISH   /// 0 KNOWN BUGS (UNVERIFIED)   /// 'TEMPORARY FIX' AGE: 14 MONTHS   /// CLEARANCE: LEVEL-5   /// PRESS F12 TO FEEL LIKE A HACKER   /// THREAT LEVEL: MILDLY CAFFEINATED   </text>
+    </g>
+  </g>
+</svg>

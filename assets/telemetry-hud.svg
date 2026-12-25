@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Subject Telemetry HUD">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes traceDraw {
+        0% { stroke-dashoffset: 680; }
+        55%, 100% { stroke-dashoffset: 0; }
+      }
+      .pulse { animation: pulseDot 1.6s ease-in-out infinite; }
+      .trace { stroke-dasharray: 680; animation: traceDraw 3.8s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="300" fill="#080808"/>
+  <rect x="12" y="12" width="1176" height="276" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+  <line x1="614" y1="12" x2="614" y2="288" stroke="#303030" stroke-width="1.2"/>
+  <line x1="6" y1="12" x2="18" y2="12" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="12" y1="6" x2="12" y2="18" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="1182" y1="12" x2="1194" y2="12" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="1188" y1="6" x2="1188" y2="18" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="6" y1="288" x2="18" y2="288" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="12" y1="282" x2="12" y2="294" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="1182" y1="288" x2="1194" y2="288" stroke="#8a8a8a" stroke-width="1.1"/>
+    <line x1="1188" y1="282" x2="1188" y2="294" stroke="#8a8a8a" stroke-width="1.1"/>
+
+  <!-- Left Panel Header -->
+  <circle cx="44" cy="44" r="4" fill="#f5f5f5" class="pulse"/>
+  <text x="58" y="49" class="mono" font-size="12" font-weight="800" letter-spacing="2" fill="#f5f5f5">INTERCEPTED METRICS</text>
+  <text x="584" y="49" text-anchor="end" class="mono" font-size="10.5" fill="#6f6f6f">SOURCE: GITHUB-METRICS.SVG</text>
+  <line x1="38" y1="60" x2="584" y2="60" stroke="#2c2c2c" stroke-width="1"/>
+
+  
+    <rect x="38" y="78" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="38" y="78" width="4" height="66" fill="#f5f5f5"/>
+    <text x="52" y="96" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">COMMITS LOGGED</text>
+    <text x="52" y="122" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">552</text>
+    <text x="52" y="136" class="mono" font-size="9" letter-spacing="1" fill="#636363">YEARLY + ARCHIVE</text>
+    <rect x="224" y="78" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="224" y="78" width="4" height="66" fill="#f5f5f5"/>
+    <text x="238" y="96" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">PULL REQUESTS</text>
+    <text x="238" y="122" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">67</text>
+    <text x="238" y="136" class="mono" font-size="9" letter-spacing="1" fill="#636363">1 REVIEWED</text>
+    <rect x="410" y="78" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="410" y="78" width="4" height="66" fill="#f5f5f5"/>
+    <text x="424" y="96" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">REPOS TOUCHED</text>
+    <text x="424" y="122" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">45</text>
+    <text x="424" y="136" class="mono" font-size="9" letter-spacing="1" fill="#636363">22 PUBLIC</text>
+    <rect x="38" y="156" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="38" y="156" width="4" height="66" fill="#f5f5f5"/>
+    <text x="52" y="174" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">STARS EARNED</text>
+    <text x="52" y="200" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">32</text>
+    <text x="52" y="214" class="mono" font-size="9" letter-spacing="1" fill="#636363">17 FOLLOWERS</text>
+    <rect x="224" y="156" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="224" y="156" width="4" height="66" fill="#f5f5f5"/>
+    <text x="238" y="174" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">DISK FOOTPRINT</text>
+    <text x="238" y="200" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">179 MB</text>
+    <text x="238" y="214" class="mono" font-size="9" letter-spacing="1" fill="#636363">MIT PREFERRED</text>
+    <rect x="410" y="156" width="174" height="66" fill="#0f0f0f" stroke="#2c2c2c" stroke-width="1"/>
+    <rect x="410" y="156" width="4" height="66" fill="#f5f5f5"/>
+    <text x="424" y="174" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#777777">TENURE</text>
+    <text x="424" y="200" class="sans" font-size="25" font-weight="900" letter-spacing="-0.8" fill="#f5f5f5">3 YRS</text>
+    <text x="424" y="214" class="mono" font-size="9" letter-spacing="1" fill="#636363">ACTIVE // IST</text>
+
+  <!-- Heartbeat / Pulse Strip -->
+  <rect x="38" y="232" width="546" height="44" fill="#0d0d0d" stroke="#242424" stroke-width="1"/>
+  <path d="M 44,264.0 L 50,264.0 L 56,264.0 L 62,264.0 L 68,264.0 L 74,264.0 L 80,264.0 L 86,264.0 L 92,264.0 L 98,257.4 L 104,270.0 L 110,254.4 L 116,258.8 L 122,267.2 L 128,263.6 L 134,264.0 L 140,264.0 L 146,264.0 L 152,264.0 L 158,264.0 L 164,264.0 L 170,264.0 L 176,264.0 L 182,264.0 L 188,264.0 L 194,264.0 L 200,264.0 L 206,264.0 L 212,264.0 L 218,264.0 L 224,264.0 L 230,257.4 L 236,270.0 L 242,254.4 L 248,258.8 L 254,267.2 L 260,263.6 L 266,264.0 L 272,264.0 L 278,264.0 L 284,264.0 L 290,264.0 L 296,264.0 L 302,264.0 L 308,264.0 L 314,264.0 L 320,264.0 L 326,264.0 L 332,264.0 L 338,264.0 L 344,264.0 L 350,264.0 L 356,264.0 L 362,257.4 L 368,270.0 L 374,254.4 L 380,258.8 L 386,267.2 L 392,263.6 L 398,264.0 L 404,264.0 L 410,264.0 L 416,264.0 L 422,264.0 L 428,264.0 L 434,264.0 L 440,264.0 L 446,264.0 L 452,264.0 L 458,264.0 L 464,264.0 L 470,264.0 L 476,264.0 L 482,264.0 L 488,264.0 L 494,257.4 L 500,270.0 L 506,254.4 L 512,258.8 L 518,267.2 L 524,263.6 L 530,264.0 L 536,264.0 L 542,264.0 L 548,264.0 L 554,264.0 L 560,264.0 L 566,264.0 L 572,264.0" fill="none" stroke="#222222" stroke-width="1.4"/>
+  <path d="M 44,264.0 L 50,264.0 L 56,264.0 L 62,264.0 L 68,264.0 L 74,264.0 L 80,264.0 L 86,264.0 L 92,264.0 L 98,257.4 L 104,270.0 L 110,254.4 L 116,258.8 L 122,267.2 L 128,263.6 L 134,264.0 L 140,264.0 L 146,264.0 L 152,264.0 L 158,264.0 L 164,264.0 L 170,264.0 L 176,264.0 L 182,264.0 L 188,264.0 L 194,264.0 L 200,264.0 L 206,264.0 L 212,264.0 L 218,264.0 L 224,264.0 L 230,257.4 L 236,270.0 L 242,254.4 L 248,258.8 L 254,267.2 L 260,263.6 L 266,264.0 L 272,264.0 L 278,264.0 L 284,264.0 L 290,264.0 L 296,264.0 L 302,264.0 L 308,264.0 L 314,264.0 L 320,264.0 L 326,264.0 L 332,264.0 L 338,264.0 L 344,264.0 L 350,264.0 L 356,264.0 L 362,257.4 L 368,270.0 L 374,254.4 L 380,258.8 L 386,267.2 L 392,263.6 L 398,264.0 L 404,264.0 L 410,264.0 L 416,264.0 L 422,264.0 L 428,264.0 L 434,264.0 L 440,264.0 L 446,264.0 L 452,264.0 L 458,264.0 L 464,264.0 L 470,264.0 L 476,264.0 L 482,264.0 L 488,264.0 L 494,257.4 L 500,270.0 L 506,254.4 L 512,258.8 L 518,267.2 L 524,263.6 L 530,264.0 L 536,264.0 L 542,264.0 L 548,264.0 L 554,264.0 L 560,264.0 L 566,264.0 L 572,264.0" fill="none" stroke="#f5f5f5" stroke-width="1.8" class="trace"/>
+  <text x="48" y="246" class="mono" font-size="9" letter-spacing="1.6" fill="#777777">SUBJECT PULSE // CAFFEINE NOMINAL</text>
+  <text x="574" y="246" text-anchor="end" class="mono" font-size="9" letter-spacing="1.4" fill="#d0d0d0">BPM: 128</text>
+
+  <!-- Right Panel Header -->
+  <text x="646" y="49" class="mono" font-size="12" font-weight="800" letter-spacing="2" fill="#f5f5f5">LANGUAGE FINGERPRINT</text>
+  <text x="1166" y="49" text-anchor="end" class="mono" font-size="10.5" fill="#6f6f6f">BYTES SHARE // TOP 6</text>
+  <line x1="646" y1="60" x2="1166" y2="60" stroke="#2c2c2c" stroke-width="1"/>
+
+  
+    <text x="646" y="97" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">PYTHON</text>
+    <rect x="762" y="85" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="85" width="222.3" height="15" fill="#f5f5f5">
+      <animate attributeName="width" from="0" to="222.3" dur="0.70s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="97" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">53.79%</text>
+    <text x="1166" y="97" text-anchor="end" class="mono" font-size="11" fill="#777777">1.79 MB</text>
+    <text x="646" y="129" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">TYPESCRIPT</text>
+    <rect x="762" y="117" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="117" width="94.0" height="15" fill="#c8c8c8">
+      <animate attributeName="width" from="0" to="94.0" dur="0.82s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="129" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">22.73%</text>
+    <text x="1166" y="129" text-anchor="end" class="mono" font-size="11" fill="#777777">758 kB</text>
+    <text x="646" y="161" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">HTML</text>
+    <rect x="762" y="149" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="149" width="28.9" height="15" fill="#828282">
+      <animate attributeName="width" from="0" to="28.9" dur="0.94s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="161" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">6.99%</text>
+    <text x="1166" y="161" text-anchor="end" class="mono" font-size="11" fill="#777777">233 kB</text>
+    <text x="646" y="193" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">CSS</text>
+    <rect x="762" y="181" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="181" width="24.6" height="15" fill="#828282">
+      <animate attributeName="width" from="0" to="24.6" dur="1.06s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="193" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">5.96%</text>
+    <text x="1166" y="193" text-anchor="end" class="mono" font-size="11" fill="#777777">199 kB</text>
+    <text x="646" y="225" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">GO</text>
+    <rect x="762" y="213" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="213" width="21.9" height="15" fill="#828282">
+      <animate attributeName="width" from="0" to="21.9" dur="1.18s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="225" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">5.30%</text>
+    <text x="1166" y="225" text-anchor="end" class="mono" font-size="11" fill="#777777">176 kB</text>
+    <text x="646" y="257" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#e6e6e6">JAVASCRIPT</text>
+    <rect x="762" y="245" width="248" height="15" fill="#181818" stroke="#303030" stroke-width="0.9"/>
+    <rect x="762" y="245" width="21.6" height="15" fill="#828282">
+      <animate attributeName="width" from="0" to="21.6" dur="1.30s" fill="freeze"/>
+    </rect>
+    <text x="1026" y="257" class="mono" font-size="11.5" font-weight="700" fill="#e6e6e6">5.22%</text>
+    <text x="1166" y="257" text-anchor="end" class="mono" font-size="11" fill="#777777">174 kB</text>
+</svg>
